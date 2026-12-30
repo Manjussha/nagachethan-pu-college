@@ -69,16 +69,6 @@ const SITE_SLOTS = [
         'jpg' => 'class room.jpg', 'webp' => null,
         'pages' => ['academics.html'], 'max' => 1200,
     ],
-    'results-1' => [
-        'label' => 'Exam results - page 1', 'where' => 'Achievements page - Latest Exam Results',
-        'jpg' => 'pg-1 EXAM -1 RESULT 2025.JPG', 'webp' => null,
-        'pages' => ['achievements.html'], 'max' => 1600,
-    ],
-    'results-2' => [
-        'label' => 'Exam results - page 2', 'where' => 'Achievements page - Latest Exam Results',
-        'jpg' => 'pg-2 EXAM-1 RESULT 2025.JPG', 'webp' => null,
-        'pages' => ['achievements.html'], 'max' => 1600,
-    ],
 ];
 
 // =====================================================================

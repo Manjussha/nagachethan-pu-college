@@ -324,54 +324,11 @@
         }
 
         /* Latest Exam Results Grid */
-        .results-images-grid {
-            display: grid;
-            grid-template-columns: repeat(2, 1fr);
-            gap: 30px;
-            margin-top: 40px;
-        }
 
-        .results-image-item {
-            position: relative;
-            border-radius: 12px;
-            overflow: hidden;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
 
-        .results-image-item:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15);
-        }
 
-        .results-image {
-            width: 100%;
-            height: auto;
-            display: block;
-            object-fit: contain;
-            background: #f5f5f5;
-        }
 
-        .results-image__label {
-            position: absolute;
-            bottom: 0;
-            left: 0;
-            right: 0;
-            background: linear-gradient(transparent, rgba(27, 94, 32, 0.9));
-            color: #FFFFFF;
-            padding: 15px;
-            margin: 0;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 600;
-            text-align: center;
-        }
 
-        @media (max-width: 768px) {
-            .results-images-grid {
-                grid-template-columns: 1fr;
-                gap: 20px;
-            }
-        }
 
         /* ============================================
            AWARDS & RECOGNITIONS
@@ -501,12 +458,12 @@
         .hon-card__score strong { display: block; background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1.75rem; font-weight: 800; line-height: 1.2; padding: 6px 4px; border-radius: 6px; }
         .hon-card__name { grid-column: 1 / -1; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid rgba(227, 179, 65, .4); text-align: center; font-family: 'Poppins', sans-serif; font-size: 1.1rem; font-weight: 600; color: var(--ink); }
 
-        .hon-list { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
-        .hon-list li { flex: 0 1 calc((100% - 42px) / 4); display: flex; align-items: center; gap: 12px; padding: 8px; border: 2px solid transparent; border-radius: 10px; background: linear-gradient(#FFFFFF, var(--cream)) padding-box, var(--gold) border-box; transition: transform .25s ease; }
-        .hon-list img { flex: none; width: 52px; height: 64px; object-fit: cover; border-radius: 5px; }
-        .hon-list div { flex: 1; min-width: 0; text-align: center; }
-        .hon-list span { display: block; font-family: 'Inter', sans-serif; font-size: .92rem; font-weight: 600; line-height: 1.25; color: var(--ink); margin-bottom: 5px; }
-        .hon-list strong { display: block; background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 700; line-height: 1.5; border-radius: 4px; }
+        .hon-list { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 16px; }
+        .hon-list li { flex: 0 1 calc((100% - 64px) / 5); display: flex; flex-direction: column; align-items: center; padding: 22px 12px 18px; text-align: center; background: linear-gradient(#FFF8E3, #FFFFFF 46%); border: 1px solid #E9DDBD; border-radius: 18px; transition: transform .25s ease, box-shadow .25s ease; }
+        .hon-list img { flex: none; width: 76px; height: 76px; object-fit: cover; object-position: top; border: 3px solid #FFFFFF; border-radius: 50%; box-shadow: 0 0 0 2px #DDAA3A; margin-bottom: 14px; }
+        .hon-list div { flex: 1; display: flex; flex-direction: column; align-items: center; min-width: 0; }
+        .hon-list span { flex: 1; font-family: 'Inter', sans-serif; font-size: 1rem; font-weight: 600; line-height: 1.3; color: var(--ink); margin-bottom: 10px; }
+        .hon-list strong { padding: 5px 16px; border-radius: 99px; background: linear-gradient(135deg, #F6DC86, #DDAA3A 55%, #C08A22); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 700; line-height: 1.2; }
 
         .hon-joined { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
         .hon-join { flex: 0 1 calc((100% - 44px) / 3); display: flex; flex-direction: column; border: 2px solid transparent; border-radius: 14px; overflow: hidden; background: linear-gradient(#FFFFFF, var(--cream)) padding-box, var(--gold) border-box; box-shadow: 0 10px 26px rgba(10, 26, 74, .1); transition: transform .25s ease; }
@@ -517,19 +474,19 @@
         .hon-join__college { flex: 1; margin: 0; padding: 12px 16px 16px; font-family: 'Inter', sans-serif; font-size: .98rem; font-weight: 600; line-height: 1.4; color: var(--ink); text-align: center; }
         .hon-join__college span { display: block; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: #8A5A0B; margin-bottom: 3px; }
 
-        @media (hover: hover) { .hon-card:hover, .hon-list li:hover, .hon-join:hover { transform: translateY(-4px); } }
+        @media (hover: hover) { .hon-card:hover, .hon-list li:hover, .hon-join:hover { transform: translateY(-4px); } .hon-list li:hover { box-shadow: 0 10px 26px rgba(10, 26, 74, .1); } }
         @media (prefers-reduced-motion: reduce) { .hon-card, .hon-list li, .hon-join { transition: none; } }
         @media (max-width: 1024px) {
             .hon-top { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
-            .hon-list li { flex-basis: calc((100% - 14px) / 2); }
+            .hon-list li { flex-basis: calc((100% - 32px) / 3); }
             .hon-join { flex-basis: calc((100% - 22px) / 2); }
         }
         @media (max-width: 640px) {
             .hon-join { flex-basis: 100%; }
             .hon-list { gap: 10px; }
-            .hon-list li { flex-basis: calc((100% - 10px) / 2); gap: 8px; padding: 6px; }
-            .hon-list img { width: 44px; height: 55px; }
-            .hon-list span { font-size: .82rem; }
+            .hon-list li { flex-basis: calc((100% - 10px) / 2); padding: 16px 8px 14px; }
+            .hon-list img { width: 66px; height: 66px; }
+            .hon-list span { font-size: .92rem; }
         }
 
         /* ============================================
@@ -917,19 +874,19 @@
                 </article>
             </div>
             <ul class="hon-list">
-                <li><img src="achievers/2026/mohammad-affan-b-i.jpg" alt="Mohammad Affan B I" width="52" height="64" loading="lazy"><div><span>Mohammad Affan B I</span><strong>93.5%</strong></div></li>
-                <li><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="52" height="64" loading="lazy"><div><span>Saritha D S</span><strong>93.5%</strong></div></li>
-                <li><img src="achievers/2026/pinaal-rajiv-s.jpg" alt="Pinaal Rajiv S" width="52" height="64" loading="lazy"><div><span>Pinaal Rajiv S</span><strong>92.66%</strong></div></li>
-                <li><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="52" height="64" loading="lazy"><div><span>Uday M M</span><strong>91%</strong></div></li>
-                <li><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="52" height="64" loading="lazy"><div><span>Mahesh Babu C</span><strong>89.16%</strong></div></li>
-                <li><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="52" height="64" loading="lazy"><div><span>Nanditha C</span><strong>87.5%</strong></div></li>
-                <li><img src="achievers/2026/taniya-majumdar.jpg" alt="Taniya Majumdar" width="52" height="64" loading="lazy"><div><span>Taniya Majumdar</span><strong>87.5%</strong></div></li>
-                <li><img src="achievers/2026/shreeraksha-s.jpg" alt="Shreeraksha S" width="52" height="64" loading="lazy"><div><span>Shreeraksha S</span><strong>84%</strong></div></li>
-                <li><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="52" height="64" loading="lazy"><div><span>M Navya</span><strong>83.33%</strong></div></li>
-                <li><img src="achievers/2026/kumar-ram-g.jpg" alt="Kumar Ram G" width="52" height="64" loading="lazy"><div><span>Kumar Ram G</span><strong>82.16%</strong></div></li>
-                <li><img src="achievers/2026/mamata.jpg" alt="Mamata" width="52" height="64" loading="lazy"><div><span>Mamata</span><strong>80.83%</strong></div></li>
-                <li><img src="achievers/2026/sahana-c.jpg" alt="Sahana C" width="52" height="64" loading="lazy"><div><span>Sahana C</span><strong>80.66%</strong></div></li>
-                <li><img src="achievers/2026/uzma-kousar.jpg" alt="Uzma Kousar" width="52" height="64" loading="lazy"><div><span>Uzma Kousar</span><strong>79.5%</strong></div></li>
+                <li><img src="achievers/2026/mohammad-affan-b-i.jpg" alt="Mohammad Affan B I" width="76" height="76" loading="lazy"><div><span>Mohammad Affan B I</span><strong>93.5%</strong></div></li>
+                <li><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="76" height="76" loading="lazy"><div><span>Saritha D S</span><strong>93.5%</strong></div></li>
+                <li><img src="achievers/2026/pinaal-rajiv-s.jpg" alt="Pinaal Rajiv S" width="76" height="76" loading="lazy"><div><span>Pinaal Rajiv S</span><strong>92.66%</strong></div></li>
+                <li><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="76" height="76" loading="lazy"><div><span>Uday M M</span><strong>91%</strong></div></li>
+                <li><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="76" height="76" loading="lazy"><div><span>Mahesh Babu C</span><strong>89.16%</strong></div></li>
+                <li><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="76" height="76" loading="lazy"><div><span>Nanditha C</span><strong>87.5%</strong></div></li>
+                <li><img src="achievers/2026/taniya-majumdar.jpg" alt="Taniya Majumdar" width="76" height="76" loading="lazy"><div><span>Taniya Majumdar</span><strong>87.5%</strong></div></li>
+                <li><img src="achievers/2026/shreeraksha-s.jpg" alt="Shreeraksha S" width="76" height="76" loading="lazy"><div><span>Shreeraksha S</span><strong>84%</strong></div></li>
+                <li><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="76" height="76" loading="lazy"><div><span>M Navya</span><strong>83.33%</strong></div></li>
+                <li><img src="achievers/2026/kumar-ram-g.jpg" alt="Kumar Ram G" width="76" height="76" loading="lazy"><div><span>Kumar Ram G</span><strong>82.16%</strong></div></li>
+                <li><img src="achievers/2026/mamata.jpg" alt="Mamata" width="76" height="76" loading="lazy"><div><span>Mamata</span><strong>80.83%</strong></div></li>
+                <li><img src="achievers/2026/sahana-c.jpg" alt="Sahana C" width="76" height="76" loading="lazy"><div><span>Sahana C</span><strong>80.66%</strong></div></li>
+                <li><img src="achievers/2026/uzma-kousar.jpg" alt="Uzma Kousar" width="76" height="76" loading="lazy"><div><span>Uzma Kousar</span><strong>79.5%</strong></div></li>
             </ul>
             <h3 class="hon-ribbon">Commerce</h3>
             <div class="hon-top">
@@ -950,43 +907,20 @@
                 </article>
             </div>
             <ul class="hon-list">
-                <li><img src="achievers/2026/hamsa-v.jpg" alt="Hamsa V" width="52" height="64" loading="lazy"><div><span>Hamsa V</span><strong>94.83%</strong></div></li>
-                <li><img src="achievers/2026/keerthana-s.jpg" alt="Keerthana S" width="52" height="64" loading="lazy"><div><span>Keerthana S</span><strong>93.66%</strong></div></li>
-                <li><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="52" height="64" loading="lazy"><div><span>Harikrishna Binu</span><strong>92.33%</strong></div></li>
-                <li><img src="achievers/2026/varshini-k-m.jpg" alt="Varshini K M" width="52" height="64" loading="lazy"><div><span>Varshini K M</span><strong>92.33%</strong></div></li>
-                <li><img src="achievers/2026/teju-u.jpg" alt="Teju U" width="52" height="64" loading="lazy"><div><span>Teju U</span><strong>90.33%</strong></div></li>
-                <li><img src="achievers/2026/raghavendra-s-talavara.jpg" alt="Raghavendra S Talavara" width="52" height="64" loading="lazy"><div><span>Raghavendra S Talavara</span><strong>90%</strong></div></li>
-                <li><img src="achievers/2026/gokul-d-n.jpg" alt="Gokul D N" width="52" height="64" loading="lazy"><div><span>Gokul D N</span><strong>89%</strong></div></li>
-                <li><img src="achievers/2026/gagana-t.jpg" alt="Gagana T" width="52" height="64" loading="lazy"><div><span>Gagana T</span><strong>87.83%</strong></div></li>
-                <li><img src="achievers/2026/s-sandeep-rao.jpg" alt="S Sandeep Rao" width="52" height="64" loading="lazy"><div><span>S Sandeep Rao</span><strong>86.66%</strong></div></li>
-                <li><img src="achievers/2026/uppu-gowthami.jpg" alt="Uppu Gowthami" width="52" height="64" loading="lazy"><div><span>Uppu Gowthami</span><strong>86.5%</strong></div></li>
-                <li><img src="achievers/2026/logesh-kanna-r.jpg" alt="Logesh Kanna R" width="52" height="64" loading="lazy"><div><span>Logesh Kanna R</span><strong>83.83%</strong></div></li>
-                <li><img src="achievers/2026/govind-d-g.jpg" alt="Govind D G" width="52" height="64" loading="lazy"><div><span>Govind D G</span><strong>83.5%</strong></div></li>
-                <li><img src="achievers/2026/k-hari-ganesh.jpg" alt="K Hari Ganesh" width="52" height="64" loading="lazy"><div><span>K Hari Ganesh</span><strong>81.33%</strong></div></li>
+                <li><img src="achievers/2026/hamsa-v.jpg" alt="Hamsa V" width="76" height="76" loading="lazy"><div><span>Hamsa V</span><strong>94.83%</strong></div></li>
+                <li><img src="achievers/2026/keerthana-s.jpg" alt="Keerthana S" width="76" height="76" loading="lazy"><div><span>Keerthana S</span><strong>93.66%</strong></div></li>
+                <li><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="76" height="76" loading="lazy"><div><span>Harikrishna Binu</span><strong>92.33%</strong></div></li>
+                <li><img src="achievers/2026/varshini-k-m.jpg" alt="Varshini K M" width="76" height="76" loading="lazy"><div><span>Varshini K M</span><strong>92.33%</strong></div></li>
+                <li><img src="achievers/2026/teju-u.jpg" alt="Teju U" width="76" height="76" loading="lazy"><div><span>Teju U</span><strong>90.33%</strong></div></li>
+                <li><img src="achievers/2026/raghavendra-s-talavara.jpg" alt="Raghavendra S Talavara" width="76" height="76" loading="lazy"><div><span>Raghavendra S Talavara</span><strong>90%</strong></div></li>
+                <li><img src="achievers/2026/gokul-d-n.jpg" alt="Gokul D N" width="76" height="76" loading="lazy"><div><span>Gokul D N</span><strong>89%</strong></div></li>
+                <li><img src="achievers/2026/gagana-t.jpg" alt="Gagana T" width="76" height="76" loading="lazy"><div><span>Gagana T</span><strong>87.83%</strong></div></li>
+                <li><img src="achievers/2026/s-sandeep-rao.jpg" alt="S Sandeep Rao" width="76" height="76" loading="lazy"><div><span>S Sandeep Rao</span><strong>86.66%</strong></div></li>
+                <li><img src="achievers/2026/uppu-gowthami.jpg" alt="Uppu Gowthami" width="76" height="76" loading="lazy"><div><span>Uppu Gowthami</span><strong>86.5%</strong></div></li>
+                <li><img src="achievers/2026/logesh-kanna-r.jpg" alt="Logesh Kanna R" width="76" height="76" loading="lazy"><div><span>Logesh Kanna R</span><strong>83.83%</strong></div></li>
+                <li><img src="achievers/2026/govind-d-g.jpg" alt="Govind D G" width="76" height="76" loading="lazy"><div><span>Govind D G</span><strong>83.5%</strong></div></li>
+                <li><img src="achievers/2026/k-hari-ganesh.jpg" alt="K Hari Ganesh" width="76" height="76" loading="lazy"><div><span>K Hari Ganesh</span><strong>81.33%</strong></div></li>
             </ul>
-        </div>
-    </section>
-
-    <!-- ============================================
-         SECTION 6: LATEST EXAM RESULTS
-    ============================================= -->
-    <section class="achieve-section" id="latestResults">
-        <div class="container">
-            <div class="achieve-section__header">
-                <span class="achieve-section__label">Recent Achievement</span>
-                <h2 class="achieve-section__title">II PU Exam-1 Results 2025-26</h2>
-                <p class="achieve-section__subtitle">Congratulations to all our toppers and achievers in the latest examination.</p>
-            </div>
-            <div class="results-images-grid">
-                <div class="results-image-item">
-                    <img src="pg-1 EXAM -1 RESULT 2025.JPG" alt="II PU Exam-1 Results 2025-26 - Page 1" loading="lazy" class="results-image" width="800" height="1100">
-                    <p class="results-image__label">Toppers List - Part 1</p>
-                </div>
-                <div class="results-image-item">
-                    <img src="pg-2 EXAM-1 RESULT 2025.JPG" alt="II PU Exam-1 Results 2025-26 - Page 2" loading="lazy" class="results-image" width="800" height="1100">
-                    <p class="results-image__label">Toppers List - Part 2</p>
-                </div>
-            </div>
         </div>
     </section>
 
@@ -1347,13 +1281,10 @@
                     <a href="https://www.youtube.com/@nagachethanapucollege4324" class="footer__social-link footer__social-link--youtube" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-youtube"></i>
                     </a>
-                    <a href="https://share.google/svdNG6nwxBPnN9Mio" class="footer__social-link footer__social-link--google" aria-label="Google" target="_blank" rel="noopener noreferrer">
+                    <a href="https://share.google/svdNG6nwxBPnN9Mio" class="footer__social-link footer__social-link--google" aria-label="Google reviews" title="Google reviews" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-google"></i>
                     </a>
                 </div>
-                <a href="https://share.google/svdNG6nwxBPnN9Mio" class="footer__review-btn" target="_blank" rel="noopener noreferrer">
-                    <i class="fas fa-star"></i> Review us on Google
-                </a>
             </div>
         </div>
     </div>
