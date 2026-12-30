@@ -141,3 +141,19 @@ label > input, label > select { margin-top: .3rem; font-weight: 400; }
     animation: spin .8s linear infinite;
 }
 @keyframes spin { to { transform: rotate(360deg); } }
+
+/* ---------- Results ---------- */
+.row > .btn { align-self: flex-end; }
+input[type=file] { max-width: 100%; font-size: .85rem; font-weight: 400; margin-top: .3rem; }
+.students { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 1rem; margin-bottom: 2rem; }
+.student { position: relative; display: grid; grid-template-columns: 64px 1fr; gap: .5rem .9rem; background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: .9rem; }
+.student > img { width: 64px; height: 64px; border-radius: 50%; object-fit: cover; object-position: top; background: #eef1ee; }
+.student__form { display: grid; grid-template-columns: minmax(0, 1fr); gap: .5rem; min-width: 0; }
+.student__form .row { flex-wrap: nowrap; margin: 0; }
+.student__form .row .pct { flex: 0 0 84px; width: 84px; }
+.student__form .btn { justify-self: start; }
+.student__rank { position: absolute; left: .9rem; top: 5.2rem; width: 64px; text-align: center; font-weight: 700; color: var(--green-dark); }
+.student__del { position: absolute; right: .9rem; bottom: .9rem; }
+
+/* Let student card fields shrink on narrow phones */
+.student > *, .student form, .student input, .student select { min-width: 0; max-width: 100%; }

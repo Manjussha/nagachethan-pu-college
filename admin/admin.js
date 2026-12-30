@@ -32,6 +32,13 @@
         });
     });
 
+    // Buttons that need their own confirmation inside a shared form
+    document.querySelectorAll('.js-confirm-btn').forEach(function (btn) {
+        btn.addEventListener('click', function (e) {
+            if (!window.confirm(btn.getAttribute('data-confirm'))) e.preventDefault();
+        });
+    });
+
     // Thumbnails of the chosen photos before upload
     document.querySelectorAll('.js-preview').forEach(function (input) {
         var box = input.closest('.drop').querySelector('.drop__previews');

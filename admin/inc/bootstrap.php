@@ -25,7 +25,7 @@ const MAX_BACKUPS = 30;
 @ini_set('memory_limit', '512M');
 @set_time_limit(120);
 
-foreach ([ADMIN_DATA, BACKUP_DIR, UPLOAD_DIR . '/gallery', UPLOAD_DIR . '/site'] as $dir) {
+foreach ([ADMIN_DATA, BACKUP_DIR, UPLOAD_DIR . '/gallery', UPLOAD_DIR . '/site', UPLOAD_DIR . '/results'] as $dir) {
     if (!is_dir($dir)) {
         mkdir($dir, 0755, true);
     }
@@ -38,6 +38,7 @@ if (!is_file(PRIVATE_DIR . '/.htaccess')) {
 require __DIR__ . '/storage.php';
 require __DIR__ . '/images.php';
 require __DIR__ . '/site.php';
+require __DIR__ . '/results.php';
 
 // ---------- Security headers ----------
 header('X-Robots-Tag: noindex, nofollow');

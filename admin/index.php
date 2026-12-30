@@ -7,7 +7,7 @@ define('NPC_ADMIN', true);
 require __DIR__ . '/inc/bootstrap.php';
 
 $view = $_GET['view'] ?? 'gallery';
-if (!in_array($view, ['gallery', 'site', 'history'], true)) {
+if (!in_array($view, ['gallery', 'results', 'site', 'history'], true)) {
     $view = 'gallery';
 }
 
@@ -148,6 +148,14 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
                 flash('success', SITE_SLOTS[$key]['label'] . ' updated on the website.');
                 redirect('site');
 
+            case 'results_year':
+            case 'results_new_batch':
+            case 'results_topper_save':
+            case 'results_achiever_save':
+            case 'results_delete':
+                flash('success', results_action($action));
+                redirect('results');
+
             case 'restore':
                 with_lock(fn() => restore_backup((string)($_POST['id'] ?? '')));
                 flash('success', 'Website restored to that earlier version.');
@@ -184,7 +192,7 @@ $setupMissing = !is_file(AUTH_FILE);
     <meta name="robots" content="noindex, nofollow">
     <title>Image Manager - Nagachethana PU College</title>
     <link rel="icon" href="../favicon-32x32.png">
-    <link rel="stylesheet" href="admin.css?v=2">
+    <link rel="stylesheet" href="admin.css?v=3">
 </head>
 <body>
 <?php if (!is_logged_in()): ?>
@@ -212,6 +220,7 @@ $setupMissing = !is_file(AUTH_FILE);
         </div>
         <nav class="tabs">
             <a href="?view=gallery" class="<?= $view === 'gallery' ? 'active' : '' ?>">Gallery</a>
+            <a href="?view=results" class="<?= $view === 'results' ? 'active' : '' ?>">Results</a>
             <a href="?view=site" class="<?= $view === 'site' ? 'active' : '' ?>">Website photos</a>
             <a href="?view=history" class="<?= $view === 'history' ? 'active' : '' ?>">History / Undo</a>
         </nav>
@@ -312,6 +321,8 @@ $setupMissing = !is_file(AUTH_FILE);
                 <?php endforeach; ?>
             </div>
 
+        <?php elseif ($view === 'results'): require __DIR__ . '/inc/results-view.php'; ?>
+
         <?php elseif ($view === 'site'): ?>
             <p class="lead">These photos appear on fixed places of the website. Choose a new photo to replace one - it goes live immediately.</p>
             <div class="grid">
@@ -371,6 +382,6 @@ $setupMissing = !is_file(AUTH_FILE);
 
     <div class="busy" hidden><div class="busy__box"><span class="spinner"></span>Uploading &amp; optimising photo&hellip;<br><small>Please keep this page open.</small></div></div>
 <?php endif; ?>
-<script src="admin.js?v=2"></script>
+<script src="admin.js?v=3"></script>
 </body>
 </html>
