@@ -236,113 +236,17 @@
         /* ============================================
            TOPPERS SHOWCASE
         ============================================= */
-        .toppers__grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
-        }
 
-        .topper-card {
-            background: #FFFFFF;
-            border-radius: 16px;
-            padding: 35px 25px;
-            text-align: center;
-            border: 2px solid transparent;
-            border-top: 4px solid #F9A825;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-            transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
-            position: relative;
-            overflow: hidden;
-        }
 
-        .topper-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
-            border-color: #F9A825;
-        }
 
-        .topper-card__star {
-            position: absolute;
-            top: 15px;
-            right: 15px;
-            color: #F9A825;
-            font-size: 1.2rem;
-        }
 
-        .topper-card__photo {
-            width: 100px;
-            height: 100px;
-            border-radius: 50%;
-            margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.5rem;
-            color: #FFFFFF;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 700;
-            position: relative;
-        }
 
-        .topper-card__photo::after {
-            content: '';
-            position: absolute;
-            inset: -4px;
-            border-radius: 50%;
-            border: 3px solid #F9A825;
-        }
 
-        .topper-card:nth-child(1) .topper-card__photo { background: linear-gradient(135deg, #1B5E20, #2E7D32); }
-        .topper-card:nth-child(2) .topper-card__photo { background: linear-gradient(135deg, #0D47A1, #1565C0); }
-        .topper-card:nth-child(3) .topper-card__photo { background: linear-gradient(135deg, #E65100, #F57C00); }
-        .topper-card:nth-child(4) .topper-card__photo { background: linear-gradient(135deg, #4A148C, #7B1FA2); }
-        .topper-card:nth-child(5) .topper-card__photo { background: linear-gradient(135deg, #B71C1C, #D32F2F); }
-        .topper-card:nth-child(6) .topper-card__photo { background: linear-gradient(135deg, #004D40, #00796B); }
 
-        /* Student photos: 2025-26 toppers and achievers */
-        .topper-card__photo img, .alumni-card__photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: top; }
-        .toppers__stream-title { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 700; color: #1B5E20; text-align: center; margin: 50px 0 25px; }
-        .achieve-section__header + .toppers__stream-title { margin-top: 0; }
-        .toppers__list { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
-        .toppers__list li { display: flex; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #E8F5E9; border-radius: 12px; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: #212121; }
-        .toppers__list img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: top; flex: none; }
-        .toppers__list span { flex: 1; min-width: 0; }
-        .toppers__list strong { font-family: 'Poppins', sans-serif; color: #1B5E20; }
-        #notableAlumni .alumni-card__college { text-align: left; }
 
-        .topper-card__name {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.2rem;
-            font-weight: 700;
-            color: #212121;
-            margin-bottom: 6px;
-        }
 
-        .topper-card__stream {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.9rem;
-            color: #616161;
-            margin-bottom: 12px;
-        }
 
-        .topper-card__percentage {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.8rem;
-            font-weight: 800;
-            color: #1B5E20;
-            margin-bottom: 4px;
-        }
 
-        .topper-card__year {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            color: #F9A825;
-            font-weight: 600;
-            background: #FFF8E1;
-            display: inline-block;
-            padding: 3px 14px;
-            border-radius: 12px;
-        }
 
         /* ============================================
            YEAR-WISE RESULTS
@@ -558,84 +462,78 @@
         /* ============================================
            NOTABLE ALUMNI
         ============================================= */
-        .alumni__grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 30px;
+
+
+
+
+
+
+
+
+
+
+        /* ============================================
+           HONOURS (toppers + achievers): navy and gold, matches the 2027-28 brochure
+        ============================================= */
+        .honours {
+            --navy: #050B3F; --navy-2: #0B2A6B; --ink: #0A1A4A; --cream: #FFFBEF;
+            --gold: linear-gradient(100deg, #A86F14 0%, #E3B341 22%, #FFF0A8 50%, #E3B341 78%, #A86F14 100%);
+            position: relative; overflow: hidden;
+            background:
+                radial-gradient(60% 420px at 0% 0%, rgba(38, 84, 200, .55), transparent 70%),
+                radial-gradient(60% 420px at 100% 100%, rgba(38, 84, 200, .5), transparent 70%),
+                var(--navy);
         }
+        .honours::before, .honours::after { content: ''; position: absolute; left: 0; right: 0; height: 5px; background: var(--gold); }
+        .honours::before { top: 0; }
+        .honours::after { bottom: 0; }
+        .honours .achieve-section__label { background: none; border: 1px solid #D9A32E; color: #FFE28A; }
+        .honours .achieve-section__title { font-family: 'Playfair Display', Georgia, serif; color: #FFF3C4; letter-spacing: .01em; font-variant-numeric: lining-nums; text-wrap: balance; }
+        .honours .achieve-section__subtitle { color: #D5DCF3; text-wrap: balance; }
 
-        .alumni-card {
-            background: #FFFFFF;
-            border-radius: 16px;
-            padding: 35px 25px;
-            text-align: center;
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.06);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-            border-bottom: 4px solid #2E7D32;
+        .hon-ribbon { background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1.25rem; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; text-align: center; padding: 10px 20px; border-radius: 6px; margin: 64px 0 24px; }
+        .achieve-section__header + .hon-ribbon, svg + .hon-ribbon { margin-top: 0; }
+
+        .hon-top { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .hon-card { display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 14px; padding: 20px 20px 18px; border: 2px solid transparent; border-radius: 14px; background: linear-gradient(160deg, #0F3A86, #06124A 70%) padding-box, var(--gold) border-box; box-shadow: 0 14px 34px rgba(0, 0, 0, .4); transition: transform .25s ease, box-shadow .25s ease; }
+        .hon-card__photo { position: relative; width: 128px; height: 124px; display: grid; place-items: center; }
+        .hon-laurel { position: absolute; inset: 0; width: 100%; height: 100%; }
+        .hon-card__photo img { position: relative; width: 74px; height: 88px; object-fit: cover; border: 2px solid #E3B341; border-radius: 6px; background: #FFFFFF; }
+        .hon-card__score { text-align: center; }
+        .hon-card__score span { display: block; font-family: 'Inter', sans-serif; font-size: .8rem; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: #FFE9A6; margin-bottom: 8px; }
+        .hon-card__score strong { display: block; background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1.75rem; font-weight: 800; line-height: 1.2; padding: 6px 4px; border-radius: 6px; }
+        .hon-card__name { grid-column: 1 / -1; margin: 12px 0 0; padding-top: 12px; border-top: 1px solid rgba(227, 179, 65, .4); text-align: center; font-family: 'Poppins', sans-serif; font-size: 1.1rem; font-weight: 600; color: #FFFFFF; }
+
+        .hon-list { list-style: none; margin: 22px 0 0; padding: 0; display: flex; flex-wrap: wrap; justify-content: center; gap: 14px; }
+        .hon-list li { flex: 0 1 calc((100% - 42px) / 4); display: flex; align-items: center; gap: 12px; padding: 8px; border: 2px solid transparent; border-radius: 10px; background: linear-gradient(#FFFFFF, var(--cream)) padding-box, var(--gold) border-box; transition: transform .25s ease; }
+        .hon-list img { flex: none; width: 52px; height: 64px; object-fit: cover; border-radius: 5px; }
+        .hon-list div { flex: 1; min-width: 0; text-align: center; }
+        .hon-list span { display: block; font-family: 'Inter', sans-serif; font-size: .92rem; font-weight: 600; line-height: 1.25; color: var(--ink); margin-bottom: 5px; }
+        .hon-list strong { display: block; background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: 1rem; font-weight: 700; line-height: 1.5; border-radius: 4px; }
+
+        .hon-joined { display: flex; flex-wrap: wrap; justify-content: center; gap: 22px; }
+        .hon-join { flex: 0 1 calc((100% - 44px) / 3); display: flex; flex-direction: column; border: 2px solid transparent; border-radius: 14px; overflow: hidden; background: linear-gradient(#FFFFFF, var(--cream)) padding-box, var(--gold) border-box; box-shadow: 0 14px 34px rgba(0, 0, 0, .35); transition: transform .25s ease; }
+        .hon-join__top { display: flex; align-items: center; gap: 12px; padding: 12px 16px 12px 10px; background: linear-gradient(160deg, #0F3A86, #06124A 75%); }
+        .hon-join__top .hon-card__photo { flex: none; width: 104px; height: 100px; }
+        .hon-join__top .hon-card__photo img { width: 60px; height: 72px; }
+        .hon-join__name { flex: 1; margin: 0; font-family: 'Poppins', sans-serif; font-size: 1.05rem; font-weight: 600; line-height: 1.35; color: #FFFFFF; text-align: center; }
+        .hon-join__course { margin: 0; padding: 9px 12px; background: var(--gold); color: var(--ink); font-family: 'Poppins', sans-serif; font-size: .98rem; font-weight: 700; text-align: center; }
+        .hon-join__college { flex: 1; margin: 0; padding: 12px 16px 16px; font-family: 'Inter', sans-serif; font-size: .98rem; font-weight: 600; line-height: 1.4; color: var(--ink); text-align: center; }
+        .hon-join__college span { display: block; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: #8A5A0B; margin-bottom: 3px; }
+
+        @media (hover: hover) { .hon-card:hover, .hon-list li:hover, .hon-join:hover { transform: translateY(-4px); } }
+        @media (prefers-reduced-motion: reduce) { .hon-card, .hon-list li, .hon-join { transition: none; } }
+        @media (max-width: 1024px) {
+            .hon-top { grid-template-columns: 1fr; max-width: 460px; margin: 0 auto; }
+            .hon-list li { flex-basis: calc((100% - 14px) / 2); }
+            .hon-join { flex-basis: calc((100% - 22px) / 2); }
         }
-
-        .alumni-card:hover {
-            transform: translateY(-8px);
-            box-shadow: 0 12px 35px rgba(0, 0, 0, 0.12);
-        }
-
-        .alumni-card__photo {
-            width: 90px;
-            height: 90px;
-            border-radius: 50%;
-            margin: 0 auto 20px;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            font-size: 2.2rem;
-            color: #FFFFFF;
-            font-family: 'Poppins', sans-serif;
-            font-weight: 700;
-        }
-
-        .alumni-card:nth-child(1) .alumni-card__photo { background: linear-gradient(135deg, #1565C0, #1976D2); }
-        .alumni-card:nth-child(2) .alumni-card__photo { background: linear-gradient(135deg, #C62828, #E53935); }
-        .alumni-card:nth-child(3) .alumni-card__photo { background: linear-gradient(135deg, #6A1B9A, #8E24AA); }
-
-        .alumni-card__name {
-            font-family: 'Poppins', sans-serif;
-            font-size: 1.15rem;
-            font-weight: 700;
-            color: #212121;
-            margin-bottom: 6px;
-        }
-
-        .alumni-card__batch {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            color: #F9A825;
-            font-weight: 600;
-            margin-bottom: 12px;
-        }
-
-        .alumni-card__achievement {
-            font-family: 'Inter', sans-serif;
-            font-size: 0.95rem;
-            color: #616161;
-            line-height: 1.6;
-            margin-bottom: 15px;
-        }
-
-        .alumni-card__college {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            font-family: 'Inter', sans-serif;
-            font-size: 0.85rem;
-            font-weight: 600;
-            color: #1B5E20;
-            background: #E8F5E9;
-            padding: 6px 14px;
-            border-radius: 20px;
-        }
-
-        .alumni-card__college i {
-            color: #2E7D32;
+        @media (max-width: 640px) {
+            .hon-join { flex-basis: 100%; }
+            .hon-list { gap: 10px; }
+            .hon-list li { flex-basis: calc((100% - 10px) / 2); gap: 8px; padding: 6px; }
+            .hon-list img { width: 44px; height: 55px; }
+            .hon-list span { font-size: .82rem; }
         }
 
         /* ============================================
@@ -728,13 +626,7 @@
                 grid-template-columns: repeat(2, 1fr);
             }
 
-            .toppers__grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
 
-            .alumni__grid {
-                grid-template-columns: repeat(2, 1fr);
-            }
         }
 
         @media (max-width: 768px) {
@@ -767,11 +659,6 @@
                 font-size: 1.8rem;
             }
 
-            .toppers__grid {
-                grid-template-columns: 1fr;
-                max-width: 400px;
-                margin: 0 auto;
-            }
 
             .results-table thead th,
             .results-table tbody td {
@@ -793,11 +680,6 @@
                 height: 14px;
             }
 
-            .alumni__grid {
-                grid-template-columns: 1fr;
-                max-width: 400px;
-                margin: 0 auto;
-            }
 
             .achieve-cta__title {
                 font-size: 1.7rem;
@@ -851,8 +733,6 @@
         @media (max-width: 360px) {
             .page-hero__title { font-size: 1.5rem; }
             .stats-overview__grid { grid-template-columns: 1fr 1fr; gap: 12px; }
-            .toppers__grid { grid-template-columns: 1fr; }
-            .alumni__grid { grid-template-columns: 1fr; }
             .results-table thead th,
             .results-table tbody td { padding: 10px 10px; font-size: 0.8rem; }
         }
@@ -887,6 +767,7 @@
       gtag('js', new Date());
       gtag('config', 'G-J5BYY5KNC9');
     </script>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" media="print" onload="this.media='all'">
 </head>
 <body>
 
@@ -1008,96 +889,84 @@
     <!-- ============================================
          SECTION 5: TOPPERS SHOWCASE
     ============================================= -->
-    <section class="achieve-section" id="toppersShowcase">
+    <section class="achieve-section honours" id="toppersShowcase">
         <div class="container">
             <div class="achieve-section__header">
                 <span class="achieve-section__label">Pride of Nagachethana</span>
                 <h2 class="achieve-section__title">II PU Board Exam Toppers 2025-26</h2>
                 <p class="achieve-section__subtitle">Congratulations to our Science and Commerce toppers of the 2025-26 batch.</p>
             </div>
-            <h3 class="toppers__stream-title">Science</h3>
-            <div class="toppers__grid">
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">Shubhashree S</h4>
-                    <p class="topper-card__stream">Science</p>
-                    <p class="topper-card__percentage">96.5%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+            <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+                <defs>
+                    <linearGradient id="honGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF0A8"/><stop offset=".5" stop-color="#D9A32E"/><stop offset="1" stop-color="#A86F14"/></linearGradient>
+                    <symbol id="honLaurel" viewBox="0 0 120 120"><g fill="url(#honGold)"><ellipse cx="51.8" cy="109.2" rx="9" ry="3.6" transform="rotate(162 51.8 109.2)"/><ellipse cx="51.8" cy="109.2" rx="9" ry="3.6" transform="rotate(218 51.8 109.2)"/><ellipse cx="36.5" cy="103.3" rx="9" ry="3.6" transform="rotate(182 36.5 103.3)"/><ellipse cx="36.5" cy="103.3" rx="9" ry="3.6" transform="rotate(238 36.5 103.3)"/><ellipse cx="24.0" cy="92.1" rx="9" ry="3.6" transform="rotate(202 24.0 92.1)"/><ellipse cx="24.0" cy="92.1" rx="9" ry="3.6" transform="rotate(258 24.0 92.1)"/><ellipse cx="15.8" cy="77.1" rx="9" ry="3.6" transform="rotate(222 15.8 77.1)"/><ellipse cx="15.8" cy="77.1" rx="9" ry="3.6" transform="rotate(278 15.8 77.1)"/><ellipse cx="13.0" cy="60.0" rx="9" ry="3.6" transform="rotate(242 13.0 60.0)"/><ellipse cx="13.0" cy="60.0" rx="9" ry="3.6" transform="rotate(298 13.0 60.0)"/><ellipse cx="15.8" cy="42.9" rx="9" ry="3.6" transform="rotate(262 15.8 42.9)"/><ellipse cx="15.8" cy="42.9" rx="9" ry="3.6" transform="rotate(318 15.8 42.9)"/><ellipse cx="24.0" cy="27.9" rx="9" ry="3.6" transform="rotate(282 24.0 27.9)"/><ellipse cx="24.0" cy="27.9" rx="9" ry="3.6" transform="rotate(338 24.0 27.9)"/><ellipse cx="36.5" cy="16.7" rx="9" ry="3.6" transform="rotate(302 36.5 16.7)"/><ellipse cx="36.5" cy="16.7" rx="9" ry="3.6" transform="rotate(358 36.5 16.7)"/><g transform="matrix(-1 0 0 1 120 0)"><ellipse cx="51.8" cy="109.2" rx="9" ry="3.6" transform="rotate(162 51.8 109.2)"/><ellipse cx="51.8" cy="109.2" rx="9" ry="3.6" transform="rotate(218 51.8 109.2)"/><ellipse cx="36.5" cy="103.3" rx="9" ry="3.6" transform="rotate(182 36.5 103.3)"/><ellipse cx="36.5" cy="103.3" rx="9" ry="3.6" transform="rotate(238 36.5 103.3)"/><ellipse cx="24.0" cy="92.1" rx="9" ry="3.6" transform="rotate(202 24.0 92.1)"/><ellipse cx="24.0" cy="92.1" rx="9" ry="3.6" transform="rotate(258 24.0 92.1)"/><ellipse cx="15.8" cy="77.1" rx="9" ry="3.6" transform="rotate(222 15.8 77.1)"/><ellipse cx="15.8" cy="77.1" rx="9" ry="3.6" transform="rotate(278 15.8 77.1)"/><ellipse cx="13.0" cy="60.0" rx="9" ry="3.6" transform="rotate(242 13.0 60.0)"/><ellipse cx="13.0" cy="60.0" rx="9" ry="3.6" transform="rotate(298 13.0 60.0)"/><ellipse cx="15.8" cy="42.9" rx="9" ry="3.6" transform="rotate(262 15.8 42.9)"/><ellipse cx="15.8" cy="42.9" rx="9" ry="3.6" transform="rotate(318 15.8 42.9)"/><ellipse cx="24.0" cy="27.9" rx="9" ry="3.6" transform="rotate(282 24.0 27.9)"/><ellipse cx="24.0" cy="27.9" rx="9" ry="3.6" transform="rotate(338 24.0 27.9)"/><ellipse cx="36.5" cy="16.7" rx="9" ry="3.6" transform="rotate(302 36.5 16.7)"/><ellipse cx="36.5" cy="16.7" rx="9" ry="3.6" transform="rotate(358 36.5 16.7)"/></g></g></symbol>
+                </defs>
+            </svg>
+            <h3 class="hon-ribbon">Science</h3>
+            <div class="hon-top">
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>96.5%</strong></div>
+                    <h4 class="hon-card__name">Shubhashree S</h4>
                 </article>
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">Musthaqali Akbarali Nadaf</h4>
-                    <p class="topper-card__stream">Science</p>
-                    <p class="topper-card__percentage">96%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>96%</strong></div>
+                    <h4 class="hon-card__name">Musthaqali Akbarali Nadaf</h4>
                 </article>
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">Dhruva Kumar L</h4>
-                    <p class="topper-card__stream">Science</p>
-                    <p class="topper-card__percentage">95.5%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>95.5%</strong></div>
+                    <h4 class="hon-card__name">Dhruva Kumar L</h4>
                 </article>
             </div>
-            <ul class="toppers__list">
-                <li><img src="achievers/2026/mohammad-affan-b-i.jpg" alt="Mohammad Affan B I" width="48" height="48" loading="lazy"><span>Mohammad Affan B I</span><strong>93.5%</strong></li>
-                <li><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="48" height="48" loading="lazy"><span>Saritha D S</span><strong>93.5%</strong></li>
-                <li><img src="achievers/2026/pinaal-rajiv-s.jpg" alt="Pinaal Rajiv S" width="48" height="48" loading="lazy"><span>Pinaal Rajiv S</span><strong>92.66%</strong></li>
-                <li><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="48" height="48" loading="lazy"><span>Uday M M</span><strong>91%</strong></li>
-                <li><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="48" height="48" loading="lazy"><span>Mahesh Babu C</span><strong>89.16%</strong></li>
-                <li><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="48" height="48" loading="lazy"><span>Nanditha C</span><strong>87.5%</strong></li>
-                <li><img src="achievers/2026/taniya-majumdar.jpg" alt="Taniya Majumdar" width="48" height="48" loading="lazy"><span>Taniya Majumdar</span><strong>87.5%</strong></li>
-                <li><img src="achievers/2026/shreeraksha-s.jpg" alt="Shreeraksha S" width="48" height="48" loading="lazy"><span>Shreeraksha S</span><strong>84%</strong></li>
-                <li><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="48" height="48" loading="lazy"><span>M Navya</span><strong>83.33%</strong></li>
-                <li><img src="achievers/2026/kumar-ram-g.jpg" alt="Kumar Ram G" width="48" height="48" loading="lazy"><span>Kumar Ram G</span><strong>82.16%</strong></li>
-                <li><img src="achievers/2026/mamata.jpg" alt="Mamata" width="48" height="48" loading="lazy"><span>Mamata</span><strong>80.83%</strong></li>
-                <li><img src="achievers/2026/sahana-c.jpg" alt="Sahana C" width="48" height="48" loading="lazy"><span>Sahana C</span><strong>80.66%</strong></li>
-                <li><img src="achievers/2026/uzma-kousar.jpg" alt="Uzma Kousar" width="48" height="48" loading="lazy"><span>Uzma Kousar</span><strong>79.5%</strong></li>
+            <ul class="hon-list">
+                <li><img src="achievers/2026/mohammad-affan-b-i.jpg" alt="Mohammad Affan B I" width="52" height="64" loading="lazy"><div><span>Mohammad Affan B I</span><strong>93.5%</strong></div></li>
+                <li><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="52" height="64" loading="lazy"><div><span>Saritha D S</span><strong>93.5%</strong></div></li>
+                <li><img src="achievers/2026/pinaal-rajiv-s.jpg" alt="Pinaal Rajiv S" width="52" height="64" loading="lazy"><div><span>Pinaal Rajiv S</span><strong>92.66%</strong></div></li>
+                <li><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="52" height="64" loading="lazy"><div><span>Uday M M</span><strong>91%</strong></div></li>
+                <li><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="52" height="64" loading="lazy"><div><span>Mahesh Babu C</span><strong>89.16%</strong></div></li>
+                <li><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="52" height="64" loading="lazy"><div><span>Nanditha C</span><strong>87.5%</strong></div></li>
+                <li><img src="achievers/2026/taniya-majumdar.jpg" alt="Taniya Majumdar" width="52" height="64" loading="lazy"><div><span>Taniya Majumdar</span><strong>87.5%</strong></div></li>
+                <li><img src="achievers/2026/shreeraksha-s.jpg" alt="Shreeraksha S" width="52" height="64" loading="lazy"><div><span>Shreeraksha S</span><strong>84%</strong></div></li>
+                <li><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="52" height="64" loading="lazy"><div><span>M Navya</span><strong>83.33%</strong></div></li>
+                <li><img src="achievers/2026/kumar-ram-g.jpg" alt="Kumar Ram G" width="52" height="64" loading="lazy"><div><span>Kumar Ram G</span><strong>82.16%</strong></div></li>
+                <li><img src="achievers/2026/mamata.jpg" alt="Mamata" width="52" height="64" loading="lazy"><div><span>Mamata</span><strong>80.83%</strong></div></li>
+                <li><img src="achievers/2026/sahana-c.jpg" alt="Sahana C" width="52" height="64" loading="lazy"><div><span>Sahana C</span><strong>80.66%</strong></div></li>
+                <li><img src="achievers/2026/uzma-kousar.jpg" alt="Uzma Kousar" width="52" height="64" loading="lazy"><div><span>Uzma Kousar</span><strong>79.5%</strong></div></li>
             </ul>
-            <h3 class="toppers__stream-title">Commerce</h3>
-            <div class="toppers__grid">
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/nandini-kumari-n.jpg" alt="Nandini Kumari N" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">Nandini Kumari N</h4>
-                    <p class="topper-card__stream">Commerce</p>
-                    <p class="topper-card__percentage">95.83%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+            <h3 class="hon-ribbon">Commerce</h3>
+            <div class="hon-top">
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/nandini-kumari-n.jpg" alt="Nandini Kumari N" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>95.83%</strong></div>
+                    <h4 class="hon-card__name">Nandini Kumari N</h4>
                 </article>
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">G D Sharan</h4>
-                    <p class="topper-card__stream">Commerce</p>
-                    <p class="topper-card__percentage">95.16%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>95.16%</strong></div>
+                    <h4 class="hon-card__name">G D Sharan</h4>
                 </article>
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo"><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="100" height="100" loading="lazy"></div>
-                    <h4 class="topper-card__name">Manaswini S K</h4>
-                    <p class="topper-card__stream">Commerce</p>
-                    <p class="topper-card__percentage">95%</p>
-                    <span class="topper-card__year">Batch 2025-26</span>
+                <article class="hon-card">
+                    <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="74" height="88" loading="lazy"></div>
+                    <div class="hon-card__score"><span>Top Score</span><strong>95%</strong></div>
+                    <h4 class="hon-card__name">Manaswini S K</h4>
                 </article>
             </div>
-            <ul class="toppers__list">
-                <li><img src="achievers/2026/hamsa-v.jpg" alt="Hamsa V" width="48" height="48" loading="lazy"><span>Hamsa V</span><strong>94.83%</strong></li>
-                <li><img src="achievers/2026/keerthana-s.jpg" alt="Keerthana S" width="48" height="48" loading="lazy"><span>Keerthana S</span><strong>93.66%</strong></li>
-                <li><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="48" height="48" loading="lazy"><span>Harikrishna Binu</span><strong>92.33%</strong></li>
-                <li><img src="achievers/2026/varshini-k-m.jpg" alt="Varshini K M" width="48" height="48" loading="lazy"><span>Varshini K M</span><strong>92.33%</strong></li>
-                <li><img src="achievers/2026/teju-u.jpg" alt="Teju U" width="48" height="48" loading="lazy"><span>Teju U</span><strong>90.33%</strong></li>
-                <li><img src="achievers/2026/raghavendra-s-talavara.jpg" alt="Raghavendra S Talavara" width="48" height="48" loading="lazy"><span>Raghavendra S Talavara</span><strong>90%</strong></li>
-                <li><img src="achievers/2026/gokul-d-n.jpg" alt="Gokul D N" width="48" height="48" loading="lazy"><span>Gokul D N</span><strong>89%</strong></li>
-                <li><img src="achievers/2026/gagana-t.jpg" alt="Gagana T" width="48" height="48" loading="lazy"><span>Gagana T</span><strong>87.83%</strong></li>
-                <li><img src="achievers/2026/s-sandeep-rao.jpg" alt="S Sandeep Rao" width="48" height="48" loading="lazy"><span>S Sandeep Rao</span><strong>86.66%</strong></li>
-                <li><img src="achievers/2026/uppu-gowthami.jpg" alt="Uppu Gowthami" width="48" height="48" loading="lazy"><span>Uppu Gowthami</span><strong>86.5%</strong></li>
-                <li><img src="achievers/2026/logesh-kanna-r.jpg" alt="Logesh Kanna R" width="48" height="48" loading="lazy"><span>Logesh Kanna R</span><strong>83.83%</strong></li>
-                <li><img src="achievers/2026/govind-d-g.jpg" alt="Govind D G" width="48" height="48" loading="lazy"><span>Govind D G</span><strong>83.5%</strong></li>
-                <li><img src="achievers/2026/k-hari-ganesh.jpg" alt="K Hari Ganesh" width="48" height="48" loading="lazy"><span>K Hari Ganesh</span><strong>81.33%</strong></li>
+            <ul class="hon-list">
+                <li><img src="achievers/2026/hamsa-v.jpg" alt="Hamsa V" width="52" height="64" loading="lazy"><div><span>Hamsa V</span><strong>94.83%</strong></div></li>
+                <li><img src="achievers/2026/keerthana-s.jpg" alt="Keerthana S" width="52" height="64" loading="lazy"><div><span>Keerthana S</span><strong>93.66%</strong></div></li>
+                <li><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="52" height="64" loading="lazy"><div><span>Harikrishna Binu</span><strong>92.33%</strong></div></li>
+                <li><img src="achievers/2026/varshini-k-m.jpg" alt="Varshini K M" width="52" height="64" loading="lazy"><div><span>Varshini K M</span><strong>92.33%</strong></div></li>
+                <li><img src="achievers/2026/teju-u.jpg" alt="Teju U" width="52" height="64" loading="lazy"><div><span>Teju U</span><strong>90.33%</strong></div></li>
+                <li><img src="achievers/2026/raghavendra-s-talavara.jpg" alt="Raghavendra S Talavara" width="52" height="64" loading="lazy"><div><span>Raghavendra S Talavara</span><strong>90%</strong></div></li>
+                <li><img src="achievers/2026/gokul-d-n.jpg" alt="Gokul D N" width="52" height="64" loading="lazy"><div><span>Gokul D N</span><strong>89%</strong></div></li>
+                <li><img src="achievers/2026/gagana-t.jpg" alt="Gagana T" width="52" height="64" loading="lazy"><div><span>Gagana T</span><strong>87.83%</strong></div></li>
+                <li><img src="achievers/2026/s-sandeep-rao.jpg" alt="S Sandeep Rao" width="52" height="64" loading="lazy"><div><span>S Sandeep Rao</span><strong>86.66%</strong></div></li>
+                <li><img src="achievers/2026/uppu-gowthami.jpg" alt="Uppu Gowthami" width="52" height="64" loading="lazy"><div><span>Uppu Gowthami</span><strong>86.5%</strong></div></li>
+                <li><img src="achievers/2026/logesh-kanna-r.jpg" alt="Logesh Kanna R" width="52" height="64" loading="lazy"><div><span>Logesh Kanna R</span><strong>83.83%</strong></div></li>
+                <li><img src="achievers/2026/govind-d-g.jpg" alt="Govind D G" width="52" height="64" loading="lazy"><div><span>Govind D G</span><strong>83.5%</strong></div></li>
+                <li><img src="achievers/2026/k-hari-ganesh.jpg" alt="K Hari Ganesh" width="52" height="64" loading="lazy"><div><span>K Hari Ganesh</span><strong>81.33%</strong></div></li>
             </ul>
         </div>
     </section>
@@ -1238,125 +1107,125 @@
     <!-- ============================================
          SECTION 8: NOTABLE ALUMNI
     ============================================= -->
-    <section class="achieve-section achieve-section--green-light" id="notableAlumni">
+    <section class="achieve-section honours" id="notableAlumni">
         <div class="container">
             <div class="achieve-section__header">
                 <span class="achieve-section__label">Our Pride</span>
                 <h2 class="achieve-section__title">Our Student Achievers</h2>
                 <p class="achieve-section__subtitle">Courses and colleges our students joined after completing II PU.</p>
             </div>
-            <div class="alumni__grid">
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Shubhashree S</h3>
-                    <p class="alumni-card__achievement">Computer Science Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Sri Venkateshwara College of Engineering
-                    </span>
+            <div class="hon-joined">
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Shubhashree S</h3>
+                    </div>
+                    <p class="hon-join__course">Computer Science Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>Sri Venkateshwara College of Engineering</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Musthaqali Akbarali Nadaf</h3>
-                    <p class="alumni-card__achievement">Computer Science Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Ambedkar Institute of Technology
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Musthaqali Akbarali Nadaf</h3>
+                    </div>
+                    <p class="hon-join__course">Computer Science Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>Ambedkar Institute of Technology</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Dhruva Kumar L</h3>
-                    <p class="alumni-card__achievement">B.Tech - AIML Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Presidency University, Bengaluru
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Dhruva Kumar L</h3>
+                    </div>
+                    <p class="hon-join__course">B.Tech - AIML Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>Presidency University, Bengaluru</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Saritha D S</h3>
-                    <p class="alumni-card__achievement">B.P.T</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Akash Institute of Medical Science
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Saritha D S</h3>
+                    </div>
+                    <p class="hon-join__course">B.P.T</p>
+                    <p class="hon-join__college"><span>Joined</span>Akash Institute of Medical Science</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Uday M M</h3>
-                    <p class="alumni-card__achievement">Aeronautical Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Sha-Shib Group of Institutions
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Uday M M</h3>
+                    </div>
+                    <p class="hon-join__course">Aeronautical Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>Sha-Shib Group of Institutions</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Mahesh Babu C</h3>
-                    <p class="alumni-card__achievement">Computer Science Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Sri Venkateshwara College of Engineering
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Mahesh Babu C</h3>
+                    </div>
+                    <p class="hon-join__course">Computer Science Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>Sri Venkateshwara College of Engineering</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Nanditha C</h3>
-                    <p class="alumni-card__achievement">B.Tech - Data Science</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> GITAM University
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Nanditha C</h3>
+                    </div>
+                    <p class="hon-join__course">B.Tech - Data Science</p>
+                    <p class="hon-join__college"><span>Joined</span>GITAM University</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">M Navya</h3>
-                    <p class="alumni-card__achievement">B.Tech - Data Science</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Cambridge Institute of Technology
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">M Navya</h3>
+                    </div>
+                    <p class="hon-join__course">B.Tech - Data Science</p>
+                    <p class="hon-join__college"><span>Joined</span>Cambridge Institute of Technology</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">G D Sharan</h3>
-                    <p class="alumni-card__achievement">B.Com (C.A)</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> RV University
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">G D Sharan</h3>
+                    </div>
+                    <p class="hon-join__course">B.Com (C.A)</p>
+                    <p class="hon-join__college"><span>Joined</span>RV University</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Manaswini S K</h3>
-                    <p class="alumni-card__achievement">Integrated B.Com</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Nitte University
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Manaswini S K</h3>
+                    </div>
+                    <p class="hon-join__course">Integrated B.Com</p>
+                    <p class="hon-join__college"><span>Joined</span>Nitte University</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Harikrishna Binu</h3>
-                    <p class="alumni-card__achievement">BCA</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Chanakya University
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Harikrishna Binu</h3>
+                    </div>
+                    <p class="hon-join__course">BCA</p>
+                    <p class="hon-join__college"><span>Joined</span>Chanakya University</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/rasinti-deepika.jpg" alt="Rasinti Deepika" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Rasinti Deepika</h3>
-                    <p class="alumni-card__achievement">B.Sc Nursing</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Dr. B.R. Ambedkar Medical College
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/rasinti-deepika.jpg" alt="Rasinti Deepika" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Rasinti Deepika</h3>
+                    </div>
+                    <p class="hon-join__course">B.Sc Nursing</p>
+                    <p class="hon-join__college"><span>Joined</span>Dr. B.R. Ambedkar Medical College</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/d-tharun.jpg" alt="D Tharun" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">D Tharun</h3>
-                    <p class="alumni-card__achievement">AIML Engineering</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> GITAM University
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/d-tharun.jpg" alt="D Tharun" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">D Tharun</h3>
+                    </div>
+                    <p class="hon-join__course">AIML Engineering</p>
+                    <p class="hon-join__college"><span>Joined</span>GITAM University</p>
                 </article>
-                <article class="alumni-card">
-                    <div class="alumni-card__photo"><img src="achievers/2026/deekshitha-g-n.jpg" alt="Deekshitha G N" width="90" height="90" loading="lazy"></div>
-                    <h3 class="alumni-card__name">Deekshitha G N</h3>
-                    <p class="alumni-card__achievement">B.Sc Nursing</p>
-                    <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Dr. B.R. Ambedkar Medical College
-                    </span>
+                <article class="hon-join">
+                    <div class="hon-join__top">
+                        <div class="hon-card__photo"><svg class="hon-laurel" aria-hidden="true"><use href="#honLaurel"/></svg><img src="achievers/2026/deekshitha-g-n.jpg" alt="Deekshitha G N" width="60" height="72" loading="lazy"></div>
+                        <h3 class="hon-join__name">Deekshitha G N</h3>
+                    </div>
+                    <p class="hon-join__course">B.Sc Nursing</p>
+                    <p class="hon-join__college"><span>Joined</span>Dr. B.R. Ambedkar Medical College</p>
                 </article>
             </div>
         </div>
@@ -1482,11 +1351,11 @@
                     <a href="https://www.youtube.com/@nagachethanapucollege4324" class="footer__social-link footer__social-link--youtube" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-youtube"></i>
                     </a>
-                    <a href="https://www.google.com/maps/place/?q=place_id:0x3bae1955d0b76287:0x8d0419a80c2d89ea" class="footer__social-link footer__social-link--google" aria-label="Google Maps" target="_blank" rel="noopener noreferrer">
+                    <a href="https://share.google/svdNG6nwxBPnN9Mio" class="footer__social-link footer__social-link--google" aria-label="Google" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-google"></i>
                     </a>
                 </div>
-                <a href="https://www.google.com/maps/place/?q=place_id:0x3bae1955d0b76287:0x8d0419a80c2d89ea" class="footer__review-btn" target="_blank" rel="noopener noreferrer">
+                <a href="https://share.google/svdNG6nwxBPnN9Mio" class="footer__review-btn" target="_blank" rel="noopener noreferrer">
                     <i class="fas fa-star"></i> Review us on Google
                 </a>
             </div>
