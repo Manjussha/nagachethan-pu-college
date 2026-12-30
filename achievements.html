@@ -299,6 +299,17 @@
         .topper-card:nth-child(5) .topper-card__photo { background: linear-gradient(135deg, #B71C1C, #D32F2F); }
         .topper-card:nth-child(6) .topper-card__photo { background: linear-gradient(135deg, #004D40, #00796B); }
 
+        /* Student photos: 2025-26 toppers and achievers */
+        .topper-card__photo img, .alumni-card__photo img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; object-position: top; }
+        .toppers__stream-title { font-family: 'Poppins', sans-serif; font-size: 1.5rem; font-weight: 700; color: #1B5E20; text-align: center; margin: 50px 0 25px; }
+        .achieve-section__header + .toppers__stream-title { margin-top: 0; }
+        .toppers__list { list-style: none; margin: 30px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 14px; }
+        .toppers__list li { display: flex; align-items: center; gap: 12px; background: #FFFFFF; border: 1px solid #E8F5E9; border-radius: 12px; padding: 10px 14px; font-family: 'Inter', sans-serif; font-size: 0.95rem; color: #212121; }
+        .toppers__list img { width: 48px; height: 48px; border-radius: 50%; object-fit: cover; object-position: top; flex: none; }
+        .toppers__list span { flex: 1; min-width: 0; }
+        .toppers__list strong { font-family: 'Poppins', sans-serif; color: #1B5E20; }
+        #notableAlumni .alumni-card__college { text-align: left; }
+
         .topper-card__name {
             font-family: 'Poppins', sans-serif;
             font-size: 1.2rem;
@@ -885,7 +896,7 @@
     <div class="container">
         <p class="announcement-bar__text">
             <i class="fas fa-bullhorn"></i>
-            <strong>Admissions Open 2026-27</strong> | <a href="/admissions" class="announcement-bar__link">Apply Now!</a>
+            <strong>Admissions Open For 2027-28</strong> | <a href="/admissions" class="announcement-bar__link">Apply Now!</a>
         </p>
         <button class="announcement-bar__close" id="closeAnnouncement" aria-label="Close announcement">
             <i class="fas fa-times"></i>
@@ -1001,65 +1012,93 @@
         <div class="container">
             <div class="achieve-section__header">
                 <span class="achieve-section__label">Pride of Nagachethana</span>
-                <h2 class="achieve-section__title">Our Toppers</h2>
-                <p class="achieve-section__subtitle">Celebrating the outstanding academic achievers who have made us proud.</p>
+                <h2 class="achieve-section__title">II PU Board Exam Toppers 2025-26</h2>
+                <p class="achieve-section__subtitle">Congratulations to our Science and Commerce toppers of the 2025-26 batch.</p>
             </div>
+            <h3 class="toppers__stream-title">Science</h3>
             <div class="toppers__grid">
-                <!-- Topper 1 -->
                 <article class="topper-card">
                     <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Priya Sharma photo placeholder">PS</div>
-                    <h3 class="topper-card__name">Priya Sharma</h3>
-                    <p class="topper-card__stream">Science (PCMB)</p>
-                    <p class="topper-card__percentage">97.5%</p>
-                    <span class="topper-card__year">Batch 2025</span>
+                    <div class="topper-card__photo"><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">Shubhashree S</h4>
+                    <p class="topper-card__stream">Science</p>
+                    <p class="topper-card__percentage">96.5%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
                 </article>
-                <!-- Topper 2 -->
                 <article class="topper-card">
                     <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Rahul Kumar photo placeholder">RK</div>
-                    <h3 class="topper-card__name">Rahul Kumar</h3>
-                    <p class="topper-card__stream">Science (PCMC)</p>
-                    <p class="topper-card__percentage">96.8%</p>
-                    <span class="topper-card__year">Batch 2025</span>
+                    <div class="topper-card__photo"><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">Musthaqali Akbarali Nadaf</h4>
+                    <p class="topper-card__stream">Science</p>
+                    <p class="topper-card__percentage">96%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
                 </article>
-                <!-- Topper 3 -->
                 <article class="topper-card">
                     <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Ananya Reddy photo placeholder">AR</div>
-                    <h3 class="topper-card__name">Ananya Reddy</h3>
-                    <p class="topper-card__stream">Commerce</p>
-                    <p class="topper-card__percentage">95.2%</p>
-                    <span class="topper-card__year">Batch 2025</span>
-                </article>
-                <!-- Topper 4 -->
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Karthik M photo placeholder">KM</div>
-                    <h3 class="topper-card__name">Karthik M</h3>
-                    <p class="topper-card__stream">Science (PCMB)</p>
-                    <p class="topper-card__percentage">98.1%</p>
-                    <span class="topper-card__year">Batch 2024</span>
-                </article>
-                <!-- Topper 5 -->
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Sneha Patil photo placeholder">SP</div>
-                    <h3 class="topper-card__name">Sneha Patil</h3>
-                    <p class="topper-card__stream">Commerce</p>
-                    <p class="topper-card__percentage">96.0%</p>
-                    <span class="topper-card__year">Batch 2024</span>
-                </article>
-                <!-- Topper 6 -->
-                <article class="topper-card">
-                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
-                    <div class="topper-card__photo" aria-label="Arjun Gowda photo placeholder">AG</div>
-                    <h3 class="topper-card__name">Arjun Gowda</h3>
-                    <p class="topper-card__stream">Science (PCMC)</p>
-                    <p class="topper-card__percentage">95.7%</p>
-                    <span class="topper-card__year">Batch 2024</span>
+                    <div class="topper-card__photo"><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">Dhruva Kumar L</h4>
+                    <p class="topper-card__stream">Science</p>
+                    <p class="topper-card__percentage">95.5%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
                 </article>
             </div>
+            <ul class="toppers__list">
+                <li><img src="achievers/2026/mohammad-affan-b-i.jpg" alt="Mohammad Affan B I" width="48" height="48" loading="lazy"><span>Mohammad Affan B I</span><strong>93.5%</strong></li>
+                <li><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="48" height="48" loading="lazy"><span>Saritha D S</span><strong>93.5%</strong></li>
+                <li><img src="achievers/2026/pinaal-rajiv-s.jpg" alt="Pinaal Rajiv S" width="48" height="48" loading="lazy"><span>Pinaal Rajiv S</span><strong>92.66%</strong></li>
+                <li><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="48" height="48" loading="lazy"><span>Uday M M</span><strong>91%</strong></li>
+                <li><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="48" height="48" loading="lazy"><span>Mahesh Babu C</span><strong>89.16%</strong></li>
+                <li><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="48" height="48" loading="lazy"><span>Nanditha C</span><strong>87.5%</strong></li>
+                <li><img src="achievers/2026/taniya-majumdar.jpg" alt="Taniya Majumdar" width="48" height="48" loading="lazy"><span>Taniya Majumdar</span><strong>87.5%</strong></li>
+                <li><img src="achievers/2026/shreeraksha-s.jpg" alt="Shreeraksha S" width="48" height="48" loading="lazy"><span>Shreeraksha S</span><strong>84%</strong></li>
+                <li><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="48" height="48" loading="lazy"><span>M Navya</span><strong>83.33%</strong></li>
+                <li><img src="achievers/2026/kumar-ram-g.jpg" alt="Kumar Ram G" width="48" height="48" loading="lazy"><span>Kumar Ram G</span><strong>82.16%</strong></li>
+                <li><img src="achievers/2026/mamata.jpg" alt="Mamata" width="48" height="48" loading="lazy"><span>Mamata</span><strong>80.83%</strong></li>
+                <li><img src="achievers/2026/sahana-c.jpg" alt="Sahana C" width="48" height="48" loading="lazy"><span>Sahana C</span><strong>80.66%</strong></li>
+                <li><img src="achievers/2026/uzma-kousar.jpg" alt="Uzma Kousar" width="48" height="48" loading="lazy"><span>Uzma Kousar</span><strong>79.5%</strong></li>
+            </ul>
+            <h3 class="toppers__stream-title">Commerce</h3>
+            <div class="toppers__grid">
+                <article class="topper-card">
+                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
+                    <div class="topper-card__photo"><img src="achievers/2026/nandini-kumari-n.jpg" alt="Nandini Kumari N" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">Nandini Kumari N</h4>
+                    <p class="topper-card__stream">Commerce</p>
+                    <p class="topper-card__percentage">95.83%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
+                </article>
+                <article class="topper-card">
+                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
+                    <div class="topper-card__photo"><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">G D Sharan</h4>
+                    <p class="topper-card__stream">Commerce</p>
+                    <p class="topper-card__percentage">95.16%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
+                </article>
+                <article class="topper-card">
+                    <span class="topper-card__star"><i class="fas fa-star"></i></span>
+                    <div class="topper-card__photo"><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="100" height="100" loading="lazy"></div>
+                    <h4 class="topper-card__name">Manaswini S K</h4>
+                    <p class="topper-card__stream">Commerce</p>
+                    <p class="topper-card__percentage">95%</p>
+                    <span class="topper-card__year">Batch 2025-26</span>
+                </article>
+            </div>
+            <ul class="toppers__list">
+                <li><img src="achievers/2026/hamsa-v.jpg" alt="Hamsa V" width="48" height="48" loading="lazy"><span>Hamsa V</span><strong>94.83%</strong></li>
+                <li><img src="achievers/2026/keerthana-s.jpg" alt="Keerthana S" width="48" height="48" loading="lazy"><span>Keerthana S</span><strong>93.66%</strong></li>
+                <li><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="48" height="48" loading="lazy"><span>Harikrishna Binu</span><strong>92.33%</strong></li>
+                <li><img src="achievers/2026/varshini-k-m.jpg" alt="Varshini K M" width="48" height="48" loading="lazy"><span>Varshini K M</span><strong>92.33%</strong></li>
+                <li><img src="achievers/2026/teju-u.jpg" alt="Teju U" width="48" height="48" loading="lazy"><span>Teju U</span><strong>90.33%</strong></li>
+                <li><img src="achievers/2026/raghavendra-s-talavara.jpg" alt="Raghavendra S Talavara" width="48" height="48" loading="lazy"><span>Raghavendra S Talavara</span><strong>90%</strong></li>
+                <li><img src="achievers/2026/gokul-d-n.jpg" alt="Gokul D N" width="48" height="48" loading="lazy"><span>Gokul D N</span><strong>89%</strong></li>
+                <li><img src="achievers/2026/gagana-t.jpg" alt="Gagana T" width="48" height="48" loading="lazy"><span>Gagana T</span><strong>87.83%</strong></li>
+                <li><img src="achievers/2026/s-sandeep-rao.jpg" alt="S Sandeep Rao" width="48" height="48" loading="lazy"><span>S Sandeep Rao</span><strong>86.66%</strong></li>
+                <li><img src="achievers/2026/uppu-gowthami.jpg" alt="Uppu Gowthami" width="48" height="48" loading="lazy"><span>Uppu Gowthami</span><strong>86.5%</strong></li>
+                <li><img src="achievers/2026/logesh-kanna-r.jpg" alt="Logesh Kanna R" width="48" height="48" loading="lazy"><span>Logesh Kanna R</span><strong>83.83%</strong></li>
+                <li><img src="achievers/2026/govind-d-g.jpg" alt="Govind D G" width="48" height="48" loading="lazy"><span>Govind D G</span><strong>83.5%</strong></li>
+                <li><img src="achievers/2026/k-hari-ganesh.jpg" alt="K Hari Ganesh" width="48" height="48" loading="lazy"><span>K Hari Ganesh</span><strong>81.33%</strong></li>
+            </ul>
         </div>
     </section>
 
@@ -1203,38 +1242,120 @@
         <div class="container">
             <div class="achieve-section__header">
                 <span class="achieve-section__label">Our Pride</span>
-                <h2 class="achieve-section__title">Notable Alumni</h2>
-                <p class="achieve-section__subtitle">Our alumni continue to excel in top institutions and careers across India.</p>
+                <h2 class="achieve-section__title">Our Student Achievers</h2>
+                <p class="achieve-section__subtitle">Courses and colleges our students joined after completing II PU.</p>
             </div>
             <div class="alumni__grid">
-                <!-- Alumni 1 -->
                 <article class="alumni-card">
-                    <div class="alumni-card__photo" aria-label="Meghana R photo placeholder">MR</div>
-                    <h3 class="alumni-card__name">Meghana R</h3>
-                    <p class="alumni-card__batch">Batch 2022 | Science (PCMB)</p>
-                    <p class="alumni-card__achievement">Secured a seat in MBBS at Bangalore Medical College through NEET with an All India Rank under 5000.</p>
+                    <div class="alumni-card__photo"><img src="achievers/2026/shubhashree-s.jpg" alt="Shubhashree S" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Shubhashree S</h3>
+                    <p class="alumni-card__achievement">Computer Science Engineering</p>
                     <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Bangalore Medical College
+                        <i class="fas fa-university"></i> Sri Venkateshwara College of Engineering
                     </span>
                 </article>
-                <!-- Alumni 2 -->
                 <article class="alumni-card">
-                    <div class="alumni-card__photo" aria-label="Vishal Nair photo placeholder">VN</div>
-                    <h3 class="alumni-card__name">Vishal Nair</h3>
-                    <p class="alumni-card__batch">Batch 2021 | Science (PCMC)</p>
-                    <p class="alumni-card__achievement">Cleared JEE Advanced and is currently pursuing B.Tech in Computer Science at NIT Surathkal.</p>
+                    <div class="alumni-card__photo"><img src="achievers/2026/musthaqali-akbarali-nadaf.jpg" alt="Musthaqali Akbarali Nadaf" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Musthaqali Akbarali Nadaf</h3>
+                    <p class="alumni-card__achievement">Computer Science Engineering</p>
                     <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> NIT Karnataka, Surathkal
+                        <i class="fas fa-university"></i> Ambedkar Institute of Technology
                     </span>
                 </article>
-                <!-- Alumni 3 -->
                 <article class="alumni-card">
-                    <div class="alumni-card__photo" aria-label="Divya Hegde photo placeholder">DH</div>
-                    <h3 class="alumni-card__name">Divya Hegde</h3>
-                    <p class="alumni-card__batch">Batch 2022 | Commerce</p>
-                    <p class="alumni-card__achievement">Topped the Commerce stream and secured admission to B.Com Honours at Christ University, Bengaluru.</p>
+                    <div class="alumni-card__photo"><img src="achievers/2026/dhruva-kumar-l.jpg" alt="Dhruva Kumar L" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Dhruva Kumar L</h3>
+                    <p class="alumni-card__achievement">B.Tech - AIML Engineering</p>
                     <span class="alumni-card__college">
-                        <i class="fas fa-university"></i> Christ University, Bengaluru
+                        <i class="fas fa-university"></i> Presidency University, Bengaluru
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/saritha-d-s.jpg" alt="Saritha D S" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Saritha D S</h3>
+                    <p class="alumni-card__achievement">B.P.T</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Akash Institute of Medical Science
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/uday-m-m.jpg" alt="Uday M M" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Uday M M</h3>
+                    <p class="alumni-card__achievement">Aeronautical Engineering</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Sha-Shib Group of Institutions
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/mahesh-babu-c.jpg" alt="Mahesh Babu C" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Mahesh Babu C</h3>
+                    <p class="alumni-card__achievement">Computer Science Engineering</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Sri Venkateshwara College of Engineering
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/nanditha-c.jpg" alt="Nanditha C" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Nanditha C</h3>
+                    <p class="alumni-card__achievement">B.Tech - Data Science</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> GITAM University
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/m-navya.jpg" alt="M Navya" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">M Navya</h3>
+                    <p class="alumni-card__achievement">B.Tech - Data Science</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Cambridge Institute of Technology
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/g-d-sharan.jpg" alt="G D Sharan" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">G D Sharan</h3>
+                    <p class="alumni-card__achievement">B.Com (C.A)</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> RV University
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/manaswini-s-k.jpg" alt="Manaswini S K" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Manaswini S K</h3>
+                    <p class="alumni-card__achievement">Integrated B.Com</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Nitte University
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/harikrishna-binu.jpg" alt="Harikrishna Binu" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Harikrishna Binu</h3>
+                    <p class="alumni-card__achievement">BCA</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Chanakya University
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/rasinti-deepika.jpg" alt="Rasinti Deepika" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Rasinti Deepika</h3>
+                    <p class="alumni-card__achievement">B.Sc Nursing</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Dr. B.R. Ambedkar Medical College
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/d-tharun.jpg" alt="D Tharun" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">D Tharun</h3>
+                    <p class="alumni-card__achievement">AIML Engineering</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> GITAM University
+                    </span>
+                </article>
+                <article class="alumni-card">
+                    <div class="alumni-card__photo"><img src="achievers/2026/deekshitha-g-n.jpg" alt="Deekshitha G N" width="90" height="90" loading="lazy"></div>
+                    <h3 class="alumni-card__name">Deekshitha G N</h3>
+                    <p class="alumni-card__achievement">B.Sc Nursing</p>
+                    <span class="alumni-card__college">
+                        <i class="fas fa-university"></i> Dr. B.R. Ambedkar Medical College
                     </span>
                 </article>
             </div>
@@ -1279,7 +1400,7 @@
                 <ul class="footer__contact">
                     <li>
                         <i class="fas fa-map-marker-alt"></i>
-                        <span>Near Raithara Santhe, Behind KIA Car Showroom, Old Town, Yelahanka, Bengaluru 560064</span>
+                        <span>100/4, Near Raithara Santhe, Yelahanka Old Town, Bengaluru - 560064</span>
                     </li>
                 </ul>
             </div>
@@ -1327,7 +1448,7 @@
                 <ul class="footer__contact">
                     <li>
                         <i class="fas fa-map-marker-alt"></i>
-                        <span>Near Raithara Santhe, Behind KIA Car Showroom, Old Town, Yelahanka, Bengaluru 560064</span>
+                        <span>100/4, Near Raithara Santhe, Yelahanka Old Town, Bengaluru - 560064</span>
                     </li>
                     <li>
                         <i class="fas fa-phone-alt"></i>
@@ -1355,7 +1476,7 @@
                     <a href="https://www.facebook.com/p/Nagachethana-PU-College-100069749096197/" class="footer__social-link footer__social-link--facebook" aria-label="Facebook" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-facebook-f"></i>
                     </a>
-                    <a href="https://www.instagram.com/nagachethanapucollege/" class="footer__social-link footer__social-link--instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
+                    <a href="https://www.instagram.com/nagachethana.pu.college/" class="footer__social-link footer__social-link--instagram" aria-label="Instagram" target="_blank" rel="noopener noreferrer">
                         <i class="fab fa-instagram"></i>
                     </a>
                     <a href="https://www.youtube.com/@nagachethanapucollege4324" class="footer__social-link footer__social-link--youtube" aria-label="YouTube" target="_blank" rel="noopener noreferrer">
@@ -1390,7 +1511,7 @@
 </button>
 
 <!-- WhatsApp Floating Button -->
-<a href="https://wa.me/919739085747?text=Hello%2C%20I%20want%20to%20enquire%20about%20PUC%20admissions%202026-27%20at%20Nagachethana%20PU%20College."
+<a href="https://wa.me/919739085747?text=Hello%2C%20I%20want%20to%20enquire%20about%20PUC%20admissions%202027-28%20at%20Nagachethana%20PU%20College."
    class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
     <i class="fab fa-whatsapp"></i>
     <span class="whatsapp-float__tooltip">Chat with us</span>
