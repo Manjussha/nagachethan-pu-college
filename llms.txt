@@ -1,6 +1,6 @@
 # Nagachethana PU College
 
-> Nagachethana PU College (College Code: AN0928) is a recognised pre-university college in Yelahanka, North Bengaluru, Karnataka, India. Established in 2015 by Mrs. G. Jayalakshmi, it offers Science (PCMB/PCMC) and Commerce (CEBA/SEBA) PUC streams with integrated NEET, KCET, and JEE coaching. It serves 1,000+ students with 50+ faculty and a 98% board pass rate.
+> Nagachethana PU College (College Code: AN0928) is a recognised pre-university college in Yelahanka, North Bengaluru, Karnataka, India. Established in 2015 by Mrs. G. Jayalakshmi, it offers Science (PCMB/PCMCs) and Commerce (CEBA/SEBA) PUC streams with integrated NEET, KCET, and JEE coaching. It serves 500+ students with 50+ faculty and a 98% board pass rate.
 
 ## Key Facts
 
@@ -14,7 +14,7 @@
 
 ## Streams
 
-- Science: PCMB, PCMC (with integrated NEET/KCET/JEE coaching)
+- Science: PCMB (NEET + KCET coaching), PCMCs (KCET + JEE coaching)
 - Commerce: CEBA, SEBA
 
 ## Pages
@@ -32,6 +32,6 @@
 - When was Nagachethana PU College founded? It was founded in 2015 in Yelahanka, Bengaluru, Karnataka.
 - Is Nagachethana PU College government or private? It is a private, government-recognised PU college under the Karnataka Department of Pre-University Education.
 - Which board does Nagachethana PU College follow? It follows the Karnataka PUC (Pre-University Course) syllabus of the Department of Pre-University Education.
-- What streams are offered? Science (PCMB and PCMC) and Commerce (CEBA and SEBA).
+- What streams are offered? Science (PCMB and PCMCs) and Commerce (CEBA and SEBA).
 - What are the college timings? Office hours are Monday to Saturday, 9:00 AM to 5:00 PM.
 - What is the pass rate? The college consistently achieves a 98% pass rate in Karnataka PUC board examinations.
